@@ -129,6 +129,10 @@ export type FeaturesConfig = {
  */
 export interface ImageConfig {
   /**
+   * Flag to enable stretched tune by default for new images.
+   */
+  stretched?: boolean;
+  /**
    * Endpoints for upload, whether using file or URL.
    */
   endpoints: {
