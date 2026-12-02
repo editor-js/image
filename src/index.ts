@@ -142,7 +142,7 @@ export default class ImageTool implements BlockTool {
       caption: '',
       withBorder: false,
       withBackground: false,
-      stretched: false,
+      stretched: this.config.stretched ?? false,
       file: {
         url: '',
       },
